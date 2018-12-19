@@ -67,12 +67,12 @@ Other Options:
 ### Projects Page
 Any visitor to the Seattle Voluntech platform should be able to view the Projects Page (three user types: 1. anonymous (no login), 2. logged in - volunteer, and 3. logged in - business). A user's view of the projects page is dependent on the user type. 
 
-1. anonymous (no login) user
+*1. anonymous (no login) user*
 * An anonymous user can navigate to the Projects Page from top navigation
 * On the Projects Page, a anonymous user can see a list of all open projects
 * An anonymous user can select a project to view project details 
 
-2. logged in business user
+*2. logged in business user*
 * A business user can navigate to the Projects Page from top navigation or Business Profile Page
 * On the Projects Page, a business user can see a lit of all open projects
 * A business user can select a project to view the Project Detail Page
@@ -83,7 +83,7 @@ else:
     a business user can view the Business Detail Page
 ```
 
-3. logged in volunteer user
+*3. logged in volunteer user*
 * A volunteer user can navigate to the Projects Page from top navigation or Volunteer Profile Page
 * On the Projects Page, a volunteer user can see a lit of all open projects
 * A volunteer user can select a project to view the Project Detail Page
